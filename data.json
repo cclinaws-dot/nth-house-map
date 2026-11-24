@@ -1708,7 +1708,7 @@
     "type": "社區大樓",
     "parkingType": "坡道平面",
     "orientation": "坐東南朝西北",
-    "status": "🟢 優先考慮",
+    "status": "❌ 已售出 / 已成交",
     "price": "1198",
     "unitPrice": "33.60",
     "targetPrice": "",
